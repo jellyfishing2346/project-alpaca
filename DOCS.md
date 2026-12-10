@@ -539,6 +539,7 @@ If Sanity is unreachable, the run fails (GitHub emails the repo owner) and nothi
 - Create it at GitHub → your profile → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**: repository access **Only select repositories → project-alpaca**; repository permissions **Contents: Read and write** (nothing else).
 - Save it in the repo at **Settings → Secrets and variables → Actions → New repository secret**, named `SNAPSHOT_TOKEN`.
 - **It expires** (GitHub caps fine-grained tokens at about a year). When it does, the nightly run fails with a 403 and GitHub emails you: generate a new token and update the secret. If the admin changes, the new admin creates their own token.
+- **Current token:** `project-alpaca-snapshot`, created Oct 16, 2026, **expires Jan 14, 2027**. Renew it in early January.#
 
 Without the secret, the workflow falls back to GitHub's built-in Actions token, which is blocked by the ruleset.
 
